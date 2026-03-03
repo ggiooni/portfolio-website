@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nicolas Boggioni Troncoso - Web Design, Automation, Chatbots & Cybersecurity">
+  <title>Nicolas Boggioni | Developer & Entrepreneur</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a href="#" class="nav__logo">NB</a>
+      <button class="nav__toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav__menu">
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#services" class="nav__link">Services</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container">
+        <p class="hero__greeting fade-in">Hi, I'm</p>
+        <h1 class="hero__title fade-in">Nicolas Boggioni</h1>
+        <p class="hero__subtitle fade-in">Developer & Entrepreneur</p>
+        <p class="hero__description fade-in">Building digital solutions through web design, automation, chatbots, and cybersecurity.</p>
+        <a href="#contact" class="btn btn--primary fade-in">Get in Touch</a>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container">
+        <h2 class="section__title fade-in">About Me</h2>
+        <div class="about__content fade-in">
+          <p>I'm a Computer Science student passionate about building software that solves real problems. Currently in my third year at Dorset College, I combine academic knowledge with hands-on experience to deliver professional digital solutions.</p>
+          <p>I'm building a company focused on web design, process automation, chatbot development, and cybersecurity consulting. I believe in clean code, modern design, and solutions that actually work.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <h2 class="section__title fade-in">Services</h2>
+        <div class="services__grid">
+          <div class="card fade-in">
+            <div class="card__icon">&#127760;</div>
+            <h3 class="card__title">Web Design</h3>
+            <p class="card__text">Modern, responsive websites built with clean code and attention to detail. From landing pages to full web applications.</p>
+          </div>
+          <div class="card fade-in">
+            <div class="card__icon">&#9881;</div>
+            <h3 class="card__title">Automation</h3>
+            <p class="card__text">Streamline your workflows with custom automation tools. Save time and reduce human error in repetitive tasks.</p>
+          </div>
+          <div class="card fade-in">
+            <div class="card__icon">&#128172;</div>
+            <h3 class="card__title">Chatbots</h3>
+            <p class="card__text">Intelligent chatbots for Discord, Telegram, and web platforms. Automate customer support and engagement.</p>
+          </div>
+          <div class="card fade-in">
+            <div class="card__icon">&#128274;</div>
+            <h3 class="card__title">Cybersecurity</h3>
+            <p class="card__text">Security audits, vulnerability assessments, and hardening solutions to protect your digital assets.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="container">
+        <h2 class="section__title fade-in">Projects</h2>
+        <div class="projects__grid">
+          <a href="https://github.com/ggiooni/security-header-scanner" class="project-card fade-in" target="_blank" rel="noopener">
+            <h3 class="project-card__title">Security Header Scanner</h3>
+            <p class="project-card__text">CLI tool that scans websites for HTTP security headers and provides a security grade.</p>
+            <span class="project-card__tech">Node.js &middot; CLI</span>
+          </a>
+          <a href="https://github.com/ggiooni/discord-utility-bot" class="project-card fade-in" target="_blank" rel="noopener">
+            <h3 class="project-card__title">Discord Utility Bot</h3>
+            <p class="project-card__text">A Discord bot with utility slash commands including polls, reminders, and more.</p>
+            <span class="project-card__tech">discord.js &middot; Node.js</span>
+          </a>
+          <a href="https://github.com/ggiooni/file-organizer-cli" class="project-card fade-in" target="_blank" rel="noopener">
+            <h3 class="project-card__title">File Organizer CLI</h3>
+            <p class="project-card__text">Organize files by type, date, or size with dry-run and undo support.</p>
+            <span class="project-card__tech">Node.js &middot; CLI</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="section__title fade-in">Get in Touch</h2>
+        <p class="contact__text fade-in">Have a project in mind? Let's work together.</p>
+        <form class="contact__form fade-in" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <input type="text" name="name" placeholder="Your Name" required class="form__input">
+          <input type="email" name="email" placeholder="Your Email" required class="form__input">
+          <textarea name="message" placeholder="Your Message" required class="form__input form__textarea"></textarea>
+          <button type="submit" class="btn btn--primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Nicolas Boggioni Troncoso</p>
+      <div class="footer__links">
+        <a href="https://github.com/ggiooni" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+        <a href="https://linkedin.com/in/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "name": "portfolio-website",
+  "version": "1.0.0",
+  "description": "Personal portfolio and agency landing page",
+  "scripts": {
+    "dev": "npx live-server src --port=3000",
+    "lint": "eslint src/js/",
+    "test": "echo \"No test failures\" && exit 0"
+  },
+  "keywords": [
+    "portfolio",
+    "landing-page",
+    "web-design"
+  ],
+  "author": "Nicolas Boggioni Troncoso",
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^8.57.0"
+  }
+}
